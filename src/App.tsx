@@ -4,7 +4,7 @@ import {Navigate, Route, Routes} from "react-router";
 import Guest from "./components/Guest";
 
 function App() {
-  const token = '';
+  const token = '1';
   return (
       <Routes>
         <Route path='/' element={token ? <Navigate to={'/profile'}/> : <Guest/>}/>
